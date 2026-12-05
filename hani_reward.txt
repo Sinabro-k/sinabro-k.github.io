@@ -78,5 +78,3 @@ ruru-shurika
 AONASI
 Caley48a
 Eri9
-TIER_0
-uta_akane
