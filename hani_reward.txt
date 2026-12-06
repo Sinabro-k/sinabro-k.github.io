@@ -61,7 +61,6 @@ Kitsune=3
 CocoMyuu
 佐倉hakase
 eSaeSa
-Ryo_1217
 Monghari
 うにゃにゃー
 TukiKanata
@@ -81,3 +80,5 @@ ruru-shurika
 AONASI
 Caley48a
 Eri9
+TIER_0
+Ryo_1217
