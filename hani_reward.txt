@@ -61,7 +61,6 @@ Kitsune=3
 CocoMyuu
 佐倉hakase
 eSaeSa
-Monghari
 うにゃにゃー
 TukiKanata
 シロナス
@@ -77,6 +76,7 @@ CyanShine
 ruru-shurika
 月見0v0
 たちょ_vrc
+Monghari
 AONASI
 Caley48a
 Eri9
