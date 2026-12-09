@@ -64,7 +64,6 @@ CocoMyuu
 eSaeSa
 Monghari
 シロナス
-TukiKanata
 LovelyFreakShow
 xFBErey
 夏草まなつ
@@ -81,3 +80,5 @@ ruru-shurika
 AONASI
 Caley48a
 Eri9
+TIER_0
+TukiKanata
