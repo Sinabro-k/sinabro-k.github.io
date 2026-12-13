@@ -76,6 +76,7 @@ ruru-shurika
 たちょ_vrc
 オレンジ【Orenge】
 masaichi482
-AONASI
 Caley48a
 Eri9
+TIER_0
+AONASI
