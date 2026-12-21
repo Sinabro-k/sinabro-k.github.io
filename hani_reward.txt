@@ -61,7 +61,6 @@ Kitsune=3
 _Ikoi_
 CocoMyuu
 佐倉hakase
-eSaeSa
 Monghari
 シロナス
 LovelyFreakShow
@@ -80,3 +79,5 @@ masaichi482
 [Sin]
 Caley48a
 Eri9
+TIER_0
+eSaeSa
