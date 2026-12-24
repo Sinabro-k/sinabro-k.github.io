@@ -59,7 +59,6 @@ eitys3
 Kitsune=3
 _Ikoi_
 kubobo
-CocoMyuu
 佐倉hakase
 Monghari
 シロナス
@@ -82,3 +81,5 @@ Caley48a
 Eri9
 TIER_2
 Madi Andre
+TIER_0
+CocoMyuu
