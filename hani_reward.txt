@@ -67,7 +67,6 @@ LovelyFreakShow
 EyraHeart
 うにゃにゃー
 xFBErey
-ホトギギス
 CyanShine
 とぱ2648
 れすふ ⁄ RsF
@@ -80,3 +79,5 @@ masaichi482
 Caley48a
 TIER_2
 Madi Andre
+TIER_0
+ホトギギス
