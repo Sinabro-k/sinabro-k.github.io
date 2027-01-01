@@ -52,7 +52,6 @@ Cloifaunt
 Mikan_Yaki
 maru4580
 migikado
-8げんまい8
 Pandora975
 ・トニオ・
 kubobo
@@ -80,3 +79,5 @@ masaichi482
 Caley48a
 TIER_2
 Madi Andre
+TIER_0
+8げんまい8
